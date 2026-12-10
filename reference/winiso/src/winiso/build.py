@@ -465,7 +465,7 @@ def stage_finalize(ctx: Ctx):
         run(["wimlib-imagex", "optimize", install], capture=True, quiet=True)
         fix_creation_times(install)
         apply_setup_du(ctx, iso)
-        refresh_boot_files(svc / "bootfiles", iso)
+        refresh_boot_files(ctx, svc / "bootfiles", iso)
 
     log("splitting winre.wim / boot image")
     tempboot = final / "tempboot.wim"
@@ -548,7 +548,7 @@ def apply_setup_du(ctx: Ctx, iso: Path):
     shutil.rmtree(du)
 
 
-def refresh_boot_files(bootfiles: Path, iso: Path):
+def refresh_boot_files(ctx: Ctx, bootfiles: Path, iso: Path):
     """convert-UUP :nonewboot -- xcopy /D: take the serviced boot manager files when newer."""
     pairs = [("bootmgfw.efi", "efi/boot/bootmgfw.efi", True), ("bootmgfw.efi", f"efi/boot/{ARCH[ctx.cfg.arch]['bootefi']}", False),
              ("bootmgr.efi", "bootmgr.efi", False), ("boot.stl", "efi/microsoft/boot/boot.stl", False),

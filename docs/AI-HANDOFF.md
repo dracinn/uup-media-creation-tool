@@ -47,3 +47,6 @@ Do not claim that pipeline produces a final valid ISO until the artifact is inde
 ## Safety boundary
 
 This tool builds installation media. It does not install Windows, partition disks, alter boot policy or touch firmware. Those actions belong to the OpenBoot installer and require separate approval.
+## Implementation plan
+
+Read `IMPLEMENTATION-PLAN.md` before implementation. It is the current phased production plan and immediate work queue.
