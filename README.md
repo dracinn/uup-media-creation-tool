@@ -31,3 +31,15 @@ That target is test input, not a hardcoded product limitation.
 - Produce a verifiable artifact: final ISO path, SHA-256, architecture, build, edition indexes and required boot files.
 
 Read `docs/AI-HANDOFF.md` before changing this repository.
+
+## Current research snapshot
+
+The repository now includes the current working research logic under `reference/` and `scripts/`:
+
+- patched ARM64/offline-capable `winiso` pipeline;
+- native `ms-delta` PSF reconstruction implementation;
+- selected UUP direct/API metadata scripts;
+- macOS/Windows VM orchestration and monitoring scripts;
+- a sanitized 26H1 manifest example with Microsoft delivery URLs removed.
+
+These are reference implementations, not yet the polished portable tool. See `THIRD_PARTY.md` for provenance and licensing.

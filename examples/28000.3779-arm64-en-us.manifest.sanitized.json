@@ -1,0 +1,425 @@
+{
+  "apiVersion": "I can't be bothered to update the version; use commit hash.",
+  "appxPresent": true,
+  "arch": "arm64",
+  "build": "28000.3779",
+  "files": {
+    "35a4876a-3fa8-4b99-8d7c-75d7e13ff8eb.AggregatedMetadata.cab": {
+      "sha1": "dc080b6089b1165dff3bb5699101f9db140686fa",
+      "sha256": "7fed054ff113d6575d0d83753eaa20b75bf44dad9931d44967ee0128330300e1",
+      "size": "2414880",
+      "uuid": "09308e7c-65ec-4318-b38d-de3b02f9b116"
+    },
+    "DesktopDeployment.cab": {
+      "sha1": "12c58797c4fdc4670fccd9f281709b5fc1476be2",
+      "sha256": "0c88b46d93e72b3059b996f073dd57c7506c7334e0a68ded9d40d0a1c18ff774",
+      "size": "13367525",
+      "uuid": "ad68ce26-31d4-4fb4-91f6-1917af8febf9"
+    },
+    "Edge.wim": {
+      "sha1": "a81f571018fb4646aa2374298c0936d4f13d4b6f",
+      "sha256": "391b396eacd8df18cd9950ff278bb9d1a0cc757689cd44f41494f40ce2fc3dbe",
+      "size": "210871538",
+      "uuid": "e333fa6d-856d-4cd3-84e6-e7d2b3445432"
+    },
+    "HyperV-OptionalFeature-VirtualMachinePlatform-Client-Disabled-FOD-Package-arm64.cab": {
+      "sha1": "7425e2a7223a320094fe211abc9ff673616c764d",
+      "sha256": "2a611507c75c44f84c6eedc7037bc79f28a3843269c7e07e4cfd3e114b82e97c",
+      "size": "18732398",
+      "uuid": "64ebea18-fe40-4b9c-9e41-5aacc589ff27"
+    },
+    "Microsoft-Edge-WebView-FOD-Package-arm64.cab": {
+      "sha1": "e625489b3797cdbbfaf74e697048c65a3f248660",
+      "sha256": "59649ee133801542955bd7d219df051253fc856f70b05033a41a11ed6db62759",
+      "size": "213501678",
+      "uuid": "571c4608-b95f-44f4-8389-906641f54905"
+    },
+    "Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package-arm64.cab": {
+      "sha1": "f3ce475957acd45bf44dc63780e0a490eff317f5",
+      "sha256": "07d475bc2275d7c5c7b7a8d0bd7a648e842f82081b134c762fc1a06fae54af7e",
+      "size": "4873049",
+      "uuid": "cafab7ef-0657-4de5-a4f2-30459a1e6af4"
+    },
+    "Microsoft-OneCore-DirectX-Database-FOD-Package-arm64.cab": {
+      "sha1": "c28eaba711d082df576de91d9e9ca3be8587e6b5",
+      "sha256": "23aabb5bae48fff4e743c12f51a382d3ec322cd5a534fd039db21263fa406593",
+      "size": "570764",
+      "uuid": "cc016b9c-9209-4ec2-9548-f9cc72a1d966"
+    },
+    "Microsoft-Win4-Feature.esd": {
+      "sha1": "f6ba42e3bddfde63ca967bab1459fc87329b7656",
+      "sha256": "a2aac026cc00b96a3b5036964c600bdd15faa559d61b66b64fd621ce309c589c",
+      "size": "223176412",
+      "uuid": "951eebbd-2e31-44a3-8214-4f5bcc4c4dd0"
+    },
+    "Microsoft-Win4-WOW64-Feature.esd": {
+      "sha1": "4e5d53bbfd4bbe8e767c11d37c66491e894973ba",
+      "sha256": "b08bedc72010e7113d8dc2c0118673a8dd8f87f892938870b6d370c5a3991268",
+      "size": "49235209",
+      "uuid": "28baa842-43db-404c-b010-397d9ef0dc0d"
+    },
+    "Microsoft-Windows-CHPE-Binaries-arm64x86-Package.esd": {
+      "sha1": "23986c6dfc851216d70c91c5cc18cc7a78b14732",
+      "sha256": "196a9605ca80b9a05f90e831a81aa2d2f350aef150898009a0cb7ae32fc2cf8a",
+      "size": "42433567",
+      "uuid": "add107b9-78c3-46fe-8627-6fd8defaf4d0"
+    },
+    "Microsoft-Windows-Client-Desktop-Required-Package.esd": {
+      "sha1": "333cdcc05443856fbdec7b59f70803f141cae393",
+      "sha256": "f1cfb721d0f1e00c012fd48a90155ad0ff301fc832b6f3a2f07c6dbb353390cf",
+      "size": "1222309728",
+      "uuid": "f10fbfa7-aec1-481d-b5de-a974de7cc922"
+    },
+    "Microsoft-Windows-Client-Desktop-Required-WOW64-Package.esd": {
+      "sha1": "96a002eea92c024ef104283fae7b8173e3607800",
+      "sha256": "19658bec289c288e421fa58dad35555ade6557f721cc6531156e59f5912a7f27",
+      "size": "181449609",
+      "uuid": "407c702c-3004-4b29-909e-903a2ef33703"
+    },
+    "Microsoft-Windows-Client-Features-Package.esd": {
+      "sha1": "d17297e933e6eecb592fa7691034a241a769a815",
+      "sha256": "36439813ecdd87cb0c86716db44d8dde5c961779405f5cbc392279cdf82411d6",
+      "size": "317107776",
+      "uuid": "a01c918c-13eb-4acf-90aa-ebb95d058992"
+    },
+    "Microsoft-Windows-Client-Features-WOW64-Package.esd": {
+      "sha1": "153a5c0d494effeb4165c040646eb121755dcd45",
+      "sha256": "54929201969e5e9af56aa2af4dc855b6b188acd555c591d8d3ea7c5777fd3d4c",
+      "size": "87350910",
+      "uuid": "c92d12b1-f2fb-484b-92c7-98103dd717ca"
+    },
+    "Microsoft-Windows-Client-LanguagePack-Package-arm64-en-us.esd": {
+      "sha1": "bcb63265599af9b5476ec2659e4b229f20b61d7d",
+      "sha256": "c627b862a518a1da30be8b55af3006d7653c95ba66ef6973b30e311adab0d5c7",
+      "size": "19013607",
+      "uuid": "5b050e25-e22a-4ea9-a02f-4bd9d236337b"
+    },
+    "Microsoft-Windows-ClientRootSecurity-Package.esd": {
+      "sha1": "66a16bf32878bbca218fb5c8a599664b262c2e27",
+      "sha256": "7307c22cf283468ce41efd615e519540eb3d635ef4758e606e109fc589c69f18",
+      "size": "20986",
+      "uuid": "92312644-d435-4cc2-aadd-f1d53c0ffce0"
+    },
+    "Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package-arm64.cab": {
+      "sha1": "b5a505ddab22858a75df67bdd6e2271df4573c45",
+      "sha256": "a5ea74a26c0aa674eee3d3366c94d2a7e60b5664a0e6bd0ad1858cab97d1b258",
+      "size": "5625513",
+      "uuid": "16556d1f-e2bd-4b3f-b8b5-41614f0c635d"
+    },
+    "Microsoft-Windows-DirectoryServices-ADAM-Client-FOD-Package-arm64.x86.cab": {
+      "sha1": "ac7829462b9cf23d292b0a45beba2d9449b8997b",
+      "sha256": "b40696f6a3a865d19ad5fc62391eea3cb6e3d11e14fbaf2dca768e7726f4f6fe",
+      "size": "507196",
+      "uuid": "8a59dd1c-fda7-4b15-b166-a91bd43b78f6"
+    },
+    "Microsoft-Windows-EditionPack-Core-Package.esd": {
+      "sha1": "3ec801f28b4c85dcab14b653c0b6a966464de838",
+      "sha256": "098f349e684199ebc9f1b0328382728fe27fadebc7ba932ed3afbd1816a9d229",
+      "size": "185073728",
+      "uuid": "9d58959b-3c01-4a55-a741-97a8bdc0e3cb"
+    },
+    "Microsoft-Windows-EditionPack-Core-WOW64-Package.esd": {
+      "sha1": "4246f9638cfff71cc5954869bd6edab8e9b4176e",
+      "sha256": "ecafdabad323e80e1bff2e51a334433548b4952dda82264ec320121609e4cc84",
+      "size": "22374572",
+      "uuid": "d8f96fc6-e7bf-4208-b59c-d21ab388f897"
+    },
+    "Microsoft-Windows-EditionPack-Professional-Package.esd": {
+      "sha1": "0d99b18615fcf2818c9e49b9c8108d017812b7e4",
+      "sha256": "70ce603d9fb0b8d39c6da644187664a19f03a470b852aa5046a0f34e97f72ab5",
+      "size": "238154812",
+      "uuid": "26a628df-6125-458a-a48f-09b649c1a822"
+    },
+    "Microsoft-Windows-EditionPack-Professional-WOW64-Package.esd": {
+      "sha1": "a18f9af3a8e704cf43933c969011a98e5d68b987",
+      "sha256": "65cd289653b5829422fd150a05f6bbead46e31408364734718a2f537510750fc",
+      "size": "24580948",
+      "uuid": "a8c6e691-fb87-4eeb-8d2a-dbe63867432f"
+    },
+    "Microsoft-Windows-EditionSpecific-Core-Package.esd": {
+      "sha1": "fb8a5fbee93b7f68e2b4f280a5c2c3809bdd078d",
+      "sha256": "f3e5b177eb8d72a13f5b5fe3e08ca0d1e0e8e094c8b5db15ef599ce585665219",
+      "size": "116808542",
+      "uuid": "67e81950-8946-4020-b035-12bc6495c346"
+    },
+    "Microsoft-Windows-EditionSpecific-Professional-Package.esd": {
+      "sha1": "a8d80d63a361757f02b9d62844def0029da1f379",
+      "sha256": "96144219d89481c8c4487103f168ffcc23101d06498f30e24043904e0b608fbc",
+      "size": "118218983",
+      "uuid": "97f67d75-8bd8-4b1d-bd83-1ff8c353ff43"
+    },
+    "Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package-arm64.cab": {
+      "sha1": "813871f9adaba53bfda85657616c1034d76d33ff",
+      "sha256": "f0ac9d8d035adb0635f35319c8fec23a51aa672d56ee41dccf737fc3746c7cbc",
+      "size": "1050243",
+      "uuid": "5a0624fc-3d6f-47cd-b46b-a73293cf1bd1"
+    },
+    "Microsoft-Windows-EnterpriseClientSync-Host-FOD-Package-arm64.x86.cab": {
+      "sha1": "6de20994152144f2fb8c428a39b2bf365837e05d",
+      "sha256": "d45180663350e9723497feb0db5d30796c92b4f6f052557db19c983279de332d",
+      "size": "50909",
+      "uuid": "62d03e54-3e19-4b33-b893-384de47a21d7"
+    },
+    "Microsoft-Windows-FoDMetadata-Package.cab": {
+      "sha1": "c42c6535eb6531a65d77aa836fd93856e03b5e04",
+      "sha256": "5cb6832032788da4aef22d2441e1cd7f454e7e0210930583a19e873a2da6a342",
+      "size": "511518",
+      "uuid": "de1c90dd-462a-4918-9855-ca66d1ded121"
+    },
+    "Microsoft-Windows-Foundation-Package.esd": {
+      "sha1": "c9f882b71214d9196934aa503affc9e346bdf5a0",
+      "sha256": "e57aa8ed92540c1d8557f03586af96672eca7c35fe3fae01c12de2a8d2ce545c",
+      "size": "26243",
+      "uuid": "7866a7a9-93d7-47a6-8174-8d765b75d308"
+    },
+    "Microsoft-Windows-Hello-Face-Package-arm64.cab": {
+      "sha1": "a9aebe6f80ab63a5676e1725a002362e1f99c9cd",
+      "sha256": "389dc6835cdcaf8b7bab136a4e6f22fe731227a7f7dbc70998d58de160d288ea",
+      "size": "59937439",
+      "uuid": "5cce52dc-0158-43d3-8869-47753f9a739f"
+    },
+    "Microsoft-Windows-InternetExplorer-Optional-Package-arm64.cab": {
+      "sha1": "8a5bdd2c7cb8960822a4d75e67526d56721802ee",
+      "sha256": "03db07fb29a11c7c9450e4691257d81d3ff64b87cdecd45aff96b9bd3ad450f0",
+      "size": "308229",
+      "uuid": "32adbeca-e614-450d-8c1a-528411d78312"
+    },
+    "Microsoft-Windows-LanguageFeatures-Basic-en-us-Package-arm64.cab": {
+      "sha1": "8cdfc2ed917772d4beb02cfc7cfd7cfc63c9f0b7",
+      "sha256": "a7bdbd58772a5b6116a8dcf4a6443fe3a2ca9db9d8baeb1eca10052f9ae66429",
+      "size": "22249244",
+      "uuid": "1c436ac2-7274-484f-af22-0a5611a60fbc"
+    },
+    "Microsoft-Windows-LanguageFeatures-Handwriting-en-us-Package-arm64.cab": {
+      "sha1": "85e8c28ad45b625513d142bfbf51c7465c050bb0",
+      "sha256": "c87191c890f5efad85447520eb99eabbab238e7539a3c35e685b7aee0e32e4b8",
+      "size": "12592749",
+      "uuid": "451bfdd8-1e04-4b0e-a423-72d9c6dc88c9"
+    },
+    "Microsoft-Windows-LanguageFeatures-OCR-en-us-Package-arm64.cab": {
+      "sha1": "1eefa19fcd04d6b9feef1d2530f97c4c803e34c5",
+      "sha256": "510f77b09aea3230f0e68188b71ff21d8903cd5df850578b3ae5b519fd5fb90c",
+      "size": "159224",
+      "uuid": "03344f32-b3fd-4bf8-a3ae-e33ce77a3882"
+    },
+    "Microsoft-Windows-LanguageFeatures-Speech-en-us-Package-arm64.cab": {
+      "sha1": "ff033f136c0dd9adaae0faf316b3c46ddb0df69b",
+      "sha256": "ef5be4c04f2e00063c78a7465293483dd4ebf2e79270a72b66575c86ef9a6e8e",
+      "size": "64418227",
+      "uuid": "de36251e-6747-4f52-b211-ff63ac7a413b"
+    },
+    "Microsoft-Windows-LanguageFeatures-TextToSpeech-en-us-Package-arm64.cab": {
+      "sha1": "6b5e0de3f342c51f8670b713ca02d7dca47d5c01",
+      "sha256": "ddbd470a9641f02878ee8b32e56f1373f341bc1da871a515d3fffab7bde63d57",
+      "size": "50168192",
+      "uuid": "7fd1e93e-334c-493f-a0be-985b6e3c5b2b"
+    },
+    "Microsoft-Windows-MediaPlayer-Package-arm64.cab": {
+      "sha1": "ed3bdc772a4d4b386ae802229b3c2582286e4eef",
+      "sha256": "12d275fbdac04043e48a1c043cab9a766e232be3793ba3869bdd16f6e4aa3eac",
+      "size": "11528696",
+      "uuid": "67660794-214a-48e6-a578-bea1587f2ea5"
+    },
+    "Microsoft-Windows-MediaPlayer-Package-arm64.x86.cab": {
+      "sha1": "bb8392fa69cf1fccc8e821c397e20f5dc614e093",
+      "sha256": "7ef67cb3271150f4ee42343fc695896df02f7d568b7e42ce7eeb1208d03b434a",
+      "size": "4637457",
+      "uuid": "a38384a3-751e-4691-89f6-5190702c2b96"
+    },
+    "Microsoft-Windows-Not-Supported-On-LTSB-Package.esd": {
+      "sha1": "3e59ea40bb9fe9f75489e83f4e63cfc6031dfdd7",
+      "sha256": "a435f21e35fac7e35fbeb405b1fd174337116fe4b01f9229bd78667eb51df8f5",
+      "size": "79683423",
+      "uuid": "c66cae61-8acf-4839-b5dd-5cb2d21e5510"
+    },
+    "Microsoft-Windows-Not-Supported-On-LTSB-WOW64-Package.esd": {
+      "sha1": "68705b32091cffaa64075b456870984f789c1857",
+      "sha256": "21ee22f68cd7d7b2ccefd580f5e1e73eb5ad228d8eb6554dfe1b8a27c36c8f2c",
+      "size": "25108",
+      "uuid": "4ba31f7c-087b-4e20-b5f0-868afbab2d98"
+    },
+    "Microsoft-Windows-Notepad-System-FoD-Package-arm64.cab": {
+      "sha1": "5c936697550612d20f0bb67a19454edabdd404f7",
+      "sha256": "0e8b19f1f813c4051deb11aeb9a5642e2cb3cca75dbc1f965466031166d3afb1",
+      "size": "198957",
+      "uuid": "64f78928-7eb2-440e-a2e5-135c5b7386fd"
+    },
+    "Microsoft-Windows-Notepad-System-FoD-Package-arm64.x86.cab": {
+      "sha1": "cb7d0b30aef19dba0fbca67a152a5b7c411a8e2c",
+      "sha256": "ae6f586bd88d571f89b032e6ed2b8f719c668df074210c1b87fc2ed23485fbdc",
+      "size": "198590",
+      "uuid": "24f6f30a-a300-4153-b061-413de54ec827"
+    },
+    "Microsoft-Windows-PowerShell-ISE-FOD-Package-arm64.cab": {
+      "sha1": "6d1ef8728ae86db5fad34668d32464185e4a06c9",
+      "sha256": "d62b2990cf15ecfbc9ada556c0f05676a9ebc5749a47dbde93ced9aa77b3e092",
+      "size": "1117332",
+      "uuid": "045e2a91-5d95-483a-9289-8a34fbbf374a"
+    },
+    "Microsoft-Windows-PowerShell-ISE-FOD-Package-arm64.x86.cab": {
+      "sha1": "8e396f419edf63eee0ef804b02768c95e1221638",
+      "sha256": "0c764e4e4d5e4389ef904f6e0f904fe9369340683673bcf74a7035cef5227f88",
+      "size": "115361",
+      "uuid": "48582adc-3f72-48a7-9496-d70ae1f7dbec"
+    },
+    "Microsoft-Windows-Printing-PMCPPC-FoD-Package-arm64.cab": {
+      "sha1": "6af5a31f21857d29392987eaf9bd83c9bb772190",
+      "sha256": "15292e12c87dc01263d0efe2401282ef44c50ccea805fda077fc976e0eeca4d1",
+      "size": "526154",
+      "uuid": "ace8d22c-9ab3-4208-9ae4-814e792652c6"
+    },
+    "Microsoft-Windows-ProjFS-OptionalFeature-FOD-Package-arm64.cab": {
+      "sha1": "8fec8215f652faefb8f2e9cce594cb2582bafb93",
+      "sha256": "aeace08f781b232b2082ab1755b634a5b295c66d314b6aff91d00a317b884f4c",
+      "size": "173006",
+      "uuid": "bbdbdb4d-5f59-423c-a9a4-475c664d68b2"
+    },
+    "Microsoft-Windows-RegulatedPackages-Package.esd": {
+      "sha1": "05e3af33ca816114be64aafff4a646dcfe3464ac",
+      "sha256": "d7d07859cb56a6e0516414c8ae780035cbe9f24061e7968175acfc89fa67d6c3",
+      "size": "38406167",
+      "uuid": "8da82677-7ef5-4924-a4ff-97d9a819cec8"
+    },
+    "Microsoft-Windows-RegulatedPackages-WOW64-Package.esd": {
+      "sha1": "81a85242a6f2b86eef30ef68978223a8f9ef4e1a",
+      "sha256": "413ea33b9785deb51e22611b56abc43e3d1c592b2498a44ab6897fbce758a796",
+      "size": "20639038",
+      "uuid": "9c749ec7-2e8b-4c7d-8879-cb26d58b0cde"
+    },
+    "Microsoft-Windows-Required-ShellExperiences-Desktop-Package.esd": {
+      "sha1": "5b1011403f08ffffb8382298e047356524e8ac91",
+      "sha256": "7ec819184fa64eb3489bba97933f65362e0029ede96389425e39f525aaf970d7",
+      "size": "13262051",
+      "uuid": "2786465c-e056-4852-bdef-8ee6f17ef367"
+    },
+    "Microsoft-Windows-Required-ShellExperiences-Desktop-WOW64-Package.esd": {
+      "sha1": "7db15e55995e3e135cdea5efb4ff19b89bab578c",
+      "sha256": "645435da7359f7fcd64adb1252144758a196b92e29a0c6ddb33ddb05e16fa900",
+      "size": "1697959",
+      "uuid": "64210b1a-6ded-412f-b996-796499559920"
+    },
+    "Microsoft-Windows-SenseClient-Fod-Package-arm64.cab": {
+      "sha1": "2321239e358e9e36201f87f5daa6a208f958156c",
+      "sha256": "d2559df0279858a22388923d0344b22a44045ea564494846b7dca5f0ed261f1e",
+      "size": "26640472",
+      "uuid": "540f2014-6d01-45bf-bd1f-1dd19dd62d0e"
+    },
+    "Microsoft-Windows-SimpleTCP-FOD-Package-arm64.cab": {
+      "sha1": "9c2f59e1b660aba46e456d005341fb3b00f1f30a",
+      "sha256": "4ee6bf9a50875efbba51d926d9fec03293576f69c119e1264504c7b9775b65df",
+      "size": "35815",
+      "uuid": "08ccc4f8-e33a-411b-98fc-860bcb47e9a3"
+    },
+    "Microsoft-Windows-SmbDirect-FOD-Package-arm64.cab": {
+      "sha1": "f11aaa198cdd0a1212ec497e362cb51a7ee8c044",
+      "sha256": "5333f2ee1b870ba3203862259012dbdc6ddd0bf34e59775c7db300be502a926c",
+      "size": "96056",
+      "uuid": "cfa99984-a80e-475b-8019-e960b43adb91"
+    },
+    "Microsoft-Windows-StepsRecorder-Package-arm64.cab": {
+      "sha1": "196e94afddd48c6094c3df945944ef1b6164fed1",
+      "sha256": "dd8c50b52489be811285a74802c6e6c4df22dfcf2935ef50354e420702e71240",
+      "size": "225879",
+      "uuid": "1c5415ad-fd51-4117-b0de-e504c3a58446"
+    },
+    "Microsoft-Windows-StepsRecorder-Package-arm64.x86.cab": {
+      "sha1": "da416148048ef46ae3be79f4f8ca4809f3c38081",
+      "sha256": "ac9a445b6c2f3492e5df617aa1003813e1801291b8faa06a428ee582a4c33ed6",
+      "size": "157570",
+      "uuid": "50383c3f-e2ab-4290-99a1-23117dfea4dd"
+    },
+    "Microsoft-Windows-TFTP-Client-FOD-Package-arm64.cab": {
+      "sha1": "32b1599091cf1621470683f912cad740dd3eca54",
+      "sha256": "0ee26a7dea77797169be21798636df7f88b802f3778c6b14d8dd49ad38cebc2f",
+      "size": "37331",
+      "uuid": "cbcad268-4fca-4a75-86f8-99628bd501d0"
+    },
+    "Microsoft-Windows-TabletPCMath-Package-arm64.cab": {
+      "sha1": "ed5bf63b3c393d584d4a9ba32aa24c02f9bb7aa0",
+      "sha256": "56955be24240b39f2fe5632e24b5d8e18af74c32f046d0e28053507b2c69704e",
+      "size": "6059907",
+      "uuid": "1944c790-7abd-4e92-9f0b-58bd70917594"
+    },
+    "Microsoft-Windows-Telnet-Client-FOD-Package-arm64.cab": {
+      "sha1": "058d2563706399870c25905c4c5f8dd706db55b7",
+      "sha256": "bc11c29aa17790d33ccc0afea1b787b0aa59d2184b83c8e9fe61cf30d0fcce5b",
+      "size": "84717",
+      "uuid": "8747fca4-f06b-4d67-8687-04db006fa133"
+    },
+    "Microsoft-Windows-VBSCRIPT-FoD-Package-arm64.cab": {
+      "sha1": "aa3fc4f0b9e8405d70814eb4dafd1cc788659093",
+      "sha256": "73a1500c2650c61bd11b48ee263f9bda7149a3266d612a7dddc098c69a4f2181",
+      "size": "408926",
+      "uuid": "4587e78d-51ed-4930-b2bb-e7f53ba36714"
+    },
+    "Microsoft-Windows-VBSCRIPT-FoD-Package-arm64.x86.cab": {
+      "sha1": "4b1635d36027d12b9b2e632904284fb6bbeaa93e",
+      "sha256": "00fdafd8df39b569128d5307bb89bfd93b11956c4d6f6aa70accca6013b24acd",
+      "size": "261227",
+      "uuid": "53465ff5-f487-4a32-9f10-5c8dfcc514db"
+    },
+    "Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package-arm64.cab": {
+      "sha1": "c127be6e9ebf38e5c4de31c0b0181cf0dc88395e",
+      "sha256": "9e6eb3b39949e0459e18e2b6ed8d3f3f74f8cb7496aaaf638def361e98850ce7",
+      "size": "25542",
+      "uuid": "b1100d13-9eef-485f-bd8b-128adcb4a7cb"
+    },
+    "Microsoft-Windows-WinOcr-FOD-Package-arm64.cab": {
+      "sha1": "b0334e253cae685ebdb40b2a24180d5bc36c0409",
+      "sha256": "0447acd6908bdaf53ef8541ebb551aa2b6b99e48cb9c9c4373b188eedbfa2d79",
+      "size": "115460",
+      "uuid": "4f5efae1-203b-4a7a-a666-bfef922240ee"
+    },
+    "Microsoft-Windows-WinOcr-FOD-Package-arm64.x86.cab": {
+      "sha1": "187ca50d1ba39f660b5438b887e3c6a53007fea5",
+      "sha256": "639a8943c46aa162b8683734a9e5d005fcbd499da24897f1440f2fb9d76ce6c7",
+      "size": "109355",
+      "uuid": "c173c0d8-8204-4300-94ad-918f1bc26d2f"
+    },
+    "OpenSSH-Client-Package-arm64.cab": {
+      "sha1": "d5986147fc63e337aaa05ddf2f403a324b43a6dd",
+      "sha256": "37cebc75d6e031fce9a243a0c7e4516c551205d8d9695e45f014bcbff4507533",
+      "size": "1806612",
+      "uuid": "b9511210-e6e9-4331-a9aa-0a2244b4b4fa"
+    },
+    "Windows11.0-KB5135185-arm64.cab": {
+      "sha1": "a643be26ecc0f93b1e40a7d9c2366440973184a8",
+      "sha256": "778a80059ffef5029afb0817b275d65cf0dcfe52e3656507a1bd1e903430b64e",
+      "size": "8488612",
+      "uuid": "b79bc6c4-a5b0-4ede-af66-269e352a2594"
+    },
+    "Windows11.0-KB5135564-arm64.msu": {
+      "sha1": "da5d3d9d83eaebfb91e0e4ba8125d101de45f375",
+      "sha256": "679592377cc68895023b3470dcd3ec11d2e3a50e49c6a2644ccd7b4bbc0e79a8",
+      "size": "4115410211",
+      "uuid": "6c0b71d0-ed75-4948-ba99-30445e517304"
+    },
+    "Windows11.0-KB5135567-arm64.cab": {
+      "sha1": "94ef7ca95e2b9a76810acf888e9727085eefef96",
+      "sha256": "0d2177c80a4a35cd3096895aa0b955451fb1375542fcab26efec56d67133f6fb",
+      "size": "346497570",
+      "uuid": "35897034-6843-4a55-b6a3-bdd106ff61bc"
+    },
+    "Windows11.0-KB5137297-arm64-NDP481.cab": {
+      "sha1": "e7546a73ba02fd8987da4f48aa2b4842cad32060",
+      "sha256": "6995526db0d8f937d24e7a9ec5d9f7d03d41b51704785e493cc53ae79db216c6",
+      "size": "61922435",
+      "uuid": "f2144302-8450-4519-a397-26732ead393d"
+    },
+    "core_en-us.esd": {
+      "sha1": "4fc41cd19ba93953287380aadc7042ffc29d46f6",
+      "sha256": "55ec33dddc734c1a4e534c9119f69007f9749537fe4592f3b338df9f366e4c48",
+      "size": "510194129",
+      "uuid": "4a5729d5-9808-435e-a148-6b0ba916cbb4"
+    },
+    "professional_en-us.esd": {
+      "sha1": "eff577592fad8110f284e1371dad1119d9ac8cfd",
+      "sha256": "65d6f9e2cdafe5affc8c5f77fc760e7de517459273cc1b1889c0746679e6e9f9",
+      "size": "480839785",
+      "uuid": "cf600745-d255-4dd4-87f0-402e622055d1"
+    }
+  },
+  "hasUpdates": true,
+  "sku": 48,
+  "updateName": "Windows 11, version 26H1 (28000.3779)"
+}
