@@ -24,3 +24,6 @@ UUPs/
 payloads/
 cache/
 work/
+
+# Rust build output
+target/
