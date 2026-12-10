@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "update_id": "35a4876a-3fa8-4b99-8d7c-75d7e13ff8eb",
+  "architecture": "arm64",
+  "language": "en-us",
+  "retrieved_at": "2026-12-10T00:00:00Z",
+  "files": [
+    {
+      "name": "core_en-us.esd",
+      "size_bytes": 1,
+      "sha1": "0000000000000000000000000000000000000000",
+      "classification": "base-edition-esd"
+    },
+    {
+      "name": "Windows11.0-KB5135564-arm64.msu",
+      "size_bytes": 1,
+      "sha1": "0000000000000000000000000000000000000000",
+      "classification": "lcu"
+    }
+  ]
+}

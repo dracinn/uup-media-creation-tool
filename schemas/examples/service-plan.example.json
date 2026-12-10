@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "build_id": "example",
+  "backend": {
+    "type": "winpe-qemu",
+    "version": "research",
+    "capabilities": [
+      "dism-cbs",
+      "arm64"
+    ]
+  },
+  "architecture": "arm64",
+  "memory_mib": 4096,
+  "pagefile_mib": 8192,
+  "cpus": 4,
+  "images": [
+    {
+      "index": 1,
+      "edition_id": "Core",
+      "name": "Windows 11 Home",
+      "wim": "<work>/install.wim"
+    },
+    {
+      "index": 2,
+      "edition_id": "Professional",
+      "name": "Windows 11 Pro",
+      "wim": "<work>/install.wim"
+    }
+  ],
+  "packages": [
+    {
+      "kind": "ssu",
+      "path": "<cache>/ssu.cab",
+      "required": true
+    },
+    {
+      "kind": "lcu",
+      "path": "<work>/lcu-expanded",
+      "required": true
+    }
+  ],
+  "options": {
+    "cleanup": false,
+    "virtual_editions": false,
+    "service_winre": true,
+    "service_setup": true,
+    "integrate_edge": true
+  }
+}

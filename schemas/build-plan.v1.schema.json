@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dracinn/uup-media-creation-tool/schemas/build-plan.v1.schema.json",
+  "title": "build-plan.v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "build_id",
+    "created_at",
+    "selection",
+    "output",
+    "servicing"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "build_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "selection": {
+      "type": "object"
+    },
+    "payload_manifest": {
+      "type": "string"
+    },
+    "work_dir": {
+      "type": "string"
+    },
+    "cache_dir": {
+      "type": "string"
+    },
+    "output": {
+      "type": "object",
+      "required": [
+        "directory",
+        "format"
+      ],
+      "properties": {
+        "directory": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "iso",
+            "wim",
+            "esd",
+            "swm",
+            "none"
+          ]
+        },
+        "compression": {
+          "enum": [
+            "none",
+            "fast",
+            "maximum",
+            "recovery"
+          ]
+        },
+        "split_size_mib": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "servicing": {
+      "type": "object",
+      "required": [
+        "backend",
+        "architecture"
+      ],
+      "properties": {
+        "backend": {
+          "enum": [
+            "winpe-qemu",
+            "windows-vm",
+            "native-windows",
+            "experimental"
+          ]
+        },
+        "architecture": {
+          "enum": [
+            "x86",
+            "x64",
+            "arm64"
+          ]
+        },
+        "cleanup": {
+          "type": "boolean"
+        },
+        "virtual_editions": {
+          "type": "boolean"
+        },
+        "memory_mib": {
+          "type": "integer",
+          "minimum": 1024
+        },
+        "pagefile_mib": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cpus": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

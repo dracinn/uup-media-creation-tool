@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dracinn/uup-media-creation-tool/schemas/build-event.v1.schema.json",
+  "title": "build-event.v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "timestamp",
+    "build_id",
+    "stage",
+    "level",
+    "event"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "build_id": {
+      "type": "string"
+    },
+    "stage": {
+      "enum": [
+        "plan",
+        "fetch",
+        "prepare",
+        "service",
+        "finalize",
+        "iso",
+        "verify",
+        "none"
+      ]
+    },
+    "level": {
+      "enum": [
+        "trace",
+        "debug",
+        "info",
+        "warning",
+        "error"
+      ]
+    },
+    "event": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "progress": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "current": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

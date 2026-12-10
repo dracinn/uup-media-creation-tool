@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "<external-output>/example.iso",
+    "size_bytes": 10776449024,
+    "sha256": "019acea27e705d8c075b6ef32680dbc9a370f07a38a3b8f2c2bd2c8ab18270f7"
+  },
+  "result": "pass",
+  "inspected_at": "2026-12-10T00:00:00Z",
+  "verifier": {
+    "name": "uup-verify",
+    "version": "0.0.0"
+  },
+  "checks": [
+    {
+      "id": "install-wim-architecture",
+      "status": "pass",
+      "detail": "ARM64 metadata observed"
+    }
+  ]
+}

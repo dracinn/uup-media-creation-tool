@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dracinn/uup-media-creation-tool/schemas/service-plan.v1.schema.json",
+  "title": "service-plan.v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "build_id",
+    "backend",
+    "architecture",
+    "images",
+    "packages"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "build_id": {
+      "type": "string"
+    },
+    "backend": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "winpe-qemu",
+            "windows-vm",
+            "native-windows",
+            "experimental"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "architecture": {
+      "enum": [
+        "x86",
+        "x64",
+        "arm64"
+      ]
+    },
+    "memory_mib": {
+      "type": "integer",
+      "minimum": 1024
+    },
+    "pagefile_mib": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cpus": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "images": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "index",
+          "edition_id",
+          "wim"
+        ],
+        "properties": {
+          "index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "edition_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "wim": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "path",
+          "required"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "unknown",
+              "metadata",
+              "base-edition-esd",
+              "edition-pack",
+              "language-pack",
+              "feature-on-demand",
+              "ssu",
+              "lcu",
+              "safeos-dynamic-update",
+              "setup-dynamic-update",
+              "dotnet-or-general-update",
+              "edge",
+              "virtual-edition-input",
+              "store-appx",
+              "other"
+            ]
+          },
+          "path": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "options": {
+      "type": "object",
+      "required": [],
+      "properties": {
+        "cleanup": {
+          "type": "boolean"
+        },
+        "virtual_editions": {
+          "type": "boolean"
+        },
+        "service_winre": {
+          "type": "boolean"
+        },
+        "service_setup": {
+          "type": "boolean"
+        },
+        "integrate_edge": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
