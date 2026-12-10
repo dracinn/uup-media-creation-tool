@@ -1,55 +1,82 @@
-# AI handoff
+# AI handoff notes
 
-This file is the no-context starting point for a fresh AI or human session.
+Read this file first when resuming work.
 
-## Why this repository exists
+## Current repository state
 
-Windows on Apple Silicon bring-up needs reproducible Windows 11 ARM64 installation media. UUP dump and related scripts can download Microsoft update payloads, but the conversion/servicing pipeline is subtle. The purpose of this repository is to turn that knowledge into a maintainable media creation tool rather than a one-off collection of scripts.
+This is still a documentation-first scaffold, but the first ARM64 research
+artifact has now been produced and independently inspected outside the
+repository. The production implementation has not yet been written.
 
-## Established reverse-engineering facts
+Start with these files:
 
-- wimlib can manipulate WIM/ESD images, but it cannot correctly perform cumulative-update integration by itself.
-- Correct update integration requires Microsoft CBS/DISM semantics: WinSxS staging, component-store registry mutation, catalogs, hardlinks, ACLs, advanced installers, package applicability, cleanup, edition operations, SafeOS handling and Edge integration.
-- `cbsexploder` is not a portable CBS implementation; it is a client around Microsoft servicing DLLs.
-- PSF payload extraction is solvable outside Windows for the current target. The pure-Rust `ms-delta` implementation has successfully reconstructed the 16 PA31-labelled payloads in the target LCU from an empty source during research.
-- The current 26H1 target LCU is an `MSWIM` container containing an SSU, an inner WIM and a PSF. Its CIX index has 101,195 entries: 101,179 RAW and 16 PA31-labelled blobs. No MumX entries were present in the examined target, so the expanded-loose-files servicing path applied.
-- The most reliable near-term architecture is a hybrid: host-side download/preparation plus a temporary Windows/WinPE servicing environment running Microsoft-native DISM/CBS.
-- WinPE normally has no pagefile. Large expanded LCUs can fail with `0x8007000e` / error 14 unless the servicing environment has enough memory commit. A scratch-disk pagefile is required in constrained helper VMs.
+1. `docs/REQUIREMENTS.md` for stable requirement IDs.
+2. `docs/ARCHITECTURE.md` for ADR-001 and component boundaries.
+3. `docs/IMPLEMENTATION-PLAN.md` for the milestone sequence.
+4. `schemas/` for machine-readable contracts once present.
+5. `reference/winiso` and `reference/ms-delta` for implementation evidence.
 
-## Current experimental evidence outside this repository
+## Validated research artifact
 
-Research artifacts live outside the repository and must not be copied wholesale into it. The useful outcomes are the facts and interface requirements, not the local paths.
+A research build created Windows 11 26H1 build `28000.3779` media for ARM64,
+en-US, Home+Pro, with virtual editions and component cleanup disabled.
 
-A patched research copy of the open-source `winiso` pipeline demonstrated:
+Independent inspection outside the repository established:
 
-- local UUP payload verification and reuse;
-- macOS/wimlib image preparation;
-- native PA31 expansion through `ms-delta`;
-- an ARM64 WinPE QEMU helper using the target build's own ARM64 DISM;
-- successful SSU and .NET integration;
-- an initial LCU failure caused by missing WinPE pagefile/memory commit, followed by a retry with an 8 GiB pagefile.
+- ISO SHA-256 `019acea27e705d8c075b6ef32680dbc9a370f07a38a3b8f2c2bd2c8ab18270f7`;
+- install image indexes for Windows 11 Home and Pro, both ARM64 and
+  `10.0.28000.3779`;
+- boot image indexes for ARM64 Windows PE and Windows Setup;
+- embedded ARM64 WinRE evidence;
+- native Aarch64 `bootaa64.efi` and kernel evidence;
+- successful QEMU boot smoke to the initial Windows 11 Setup language screen
+  after manual boot-loader invocation from the UEFI shell.
 
-Do not claim that pipeline produces a final valid ISO until the artifact is independently verified.
+This is not blanket validation. It does not validate x64, other languages,
+virtual editions, cleanup, production error handling or automatic firmware
+boot selection on every implementation. The first servicing attempt failed at
+the expanded LCU until the WinPE environment was given an 8 GiB pagefile.
 
-## Immediate implementation order
+All large artifacts, payload caches, verification reports and evidence bundles
+remain outside the repository. Do not commit them.
 
-1. Implement the UUP metadata client and selection model.
-2. Implement a resumable payload downloader with size/hash verification.
-3. Implement payload classification and local stage-state persistence.
-4. Implement host-side WIM/ESD preparation using a clearly versioned backend.
-5. Implement the servicing backend abstraction:
-   - native Windows host backend;
-   - Windows VM backend;
-   - WinPE helper backend.
-6. Implement ISO writer and verification.
-7. Only then design the app UI around the already-working CLI engine.
+## Key architectural decision
 
-## Safety boundary
+ADR-001 selects an incremental Rust core and CLI. Python `reference/winiso`
+is the executable oracle/research implementation, not the production product.
+`reference/ms-delta` should be reused where it satisfies the delta contract.
+A UI is deferred until the CLI engine is reliable.
 
-This tool builds installation media. It does not install Windows, partition disks, alter boot policy or touch firmware. Those actions belong to the OpenBoot installer and require separate approval.
-## Implementation plan
+## Immediate next work
 
-Read `IMPLEMENTATION-PLAN.md` before implementation. It is the current phased production plan and immediate work queue.
-## Successful build evidence
+1. Continue the metadata vertical slice: schema-conformance tests, richer
+   capability modeling, expiration/refresh behavior and sanitized fixtures.
+2. Implement the verified cache/downloader next.
+3. Port the independent verifier early; it is the correctness anchor.
+4. Then implement preparation state/classification and the servicing backend
+   interface.
 
-Read `BUILD-28000.3779-HANDOFF.md` for the first successful end-to-end ARM64 26H1 build, exact failures/fixes, verification evidence and next implementation instructions.
+Completed since the validation artifact:
+
+- schemas and schema examples now exist under `schemas/`;
+- machine-specific operational scripts were parameterized and quarantined as
+  research references;
+- the private and repository `winiso` research copies were diffed and are
+  currently identical after the finalize fix;
+- a Rust workspace now exists with `uup-core`, `uup-metadata` and `uup-cli`;
+- the metadata client can search updates, inspect languages/editions and emit
+  redacted schema-shaped selection/payload manifests;
+- a redacted live smoke of the validated target produced 69 files totaling
+  9,260,873,057 bytes, matching the research payload shape, with no signed
+  URLs persisted.
+
+## Hard rules reminders
+
+- Never commit Microsoft payloads, ISOs, WIM/ESD/CAB/MSU/PSF files, signed
+  URLs, tokens, keys or machine-local absolute paths.
+- Never claim an ISO is valid merely because it was created.
+- Verification must inspect content metadata independently.
+- Preserve servicing logs before retry or cleanup.
+- Keep network access explicit and logged.
+- Hardware installation/OpenBoot handoff remains outside the media-creation
+  engine.

@@ -6,7 +6,7 @@ The goal is a reliable command-line tool first and an app second. It must let th
 
 ## Status
 
-Repository scaffold plus research implementation. A first end-to-end ARM64 26H1 ISO has been produced and independently metadata-verified; see `docs/BUILD-28000.3779-HANDOFF.md`. The production tool is still in requirements/architecture/early implementation planning, not a finished downloader.
+Repository scaffold plus research implementation. A first end-to-end ARM64 26H1 ISO has been produced and independently metadata-verified; see `docs/BUILD-28000.3779-HANDOFF.md`. The production Rust core is still incomplete, but initial schemas and a metadata-client vertical slice now exist. This is not yet a finished downloader or media builder.
 
 The immediate reference target used during bring-up is:
 
@@ -30,7 +30,7 @@ That target is test input, not a hardcoded product limitation.
 - Treat CBS/DISM servicing semantics as correctness-critical. wimlib alone is not a replacement for Microsoft servicing.
 - Produce a verifiable artifact: final ISO path, SHA-256, architecture, build, edition indexes and required boot files.
 
-Read `docs/AI-HANDOFF.md` before changing this repository.
+Read `docs/AI-HANDOFF.md` before changing this repository. Useful verification commands are `python3 tools/check_repo.py` and, with a Rust toolchain available, `cargo test --workspace --locked`.
 
 ## Current research snapshot
 
