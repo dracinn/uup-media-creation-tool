@@ -1,0 +1,26 @@
+# OS/editor noise
+.DS_Store
+*.swp
+*~
+
+# Build/test output
+build/
+dist/
+out/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Download and image artifacts — never commit payloads
+*.iso
+*.wim
+*.esd
+*.swm
+*.cab
+*.msu
+*.psf
+*.bin
+UUPs/
+payloads/
+cache/
+work/
