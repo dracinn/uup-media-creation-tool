@@ -50,3 +50,6 @@ This tool builds installation media. It does not install Windows, partition disk
 ## Implementation plan
 
 Read `IMPLEMENTATION-PLAN.md` before implementation. It is the current phased production plan and immediate work queue.
+## Successful build evidence
+
+Read `BUILD-28000.3779-HANDOFF.md` for the first successful end-to-end ARM64 26H1 build, exact failures/fixes, verification evidence and next implementation instructions.

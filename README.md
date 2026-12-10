@@ -6,7 +6,7 @@ The goal is a reliable command-line tool first and an app second. It must let th
 
 ## Status
 
-Repository scaffold. The current milestone is requirements and architecture capture, not a working downloader.
+Repository scaffold plus research implementation. A first end-to-end ARM64 26H1 ISO has been produced and independently metadata-verified; see `docs/BUILD-28000.3779-HANDOFF.md`. The production tool is still in requirements/architecture/early implementation planning, not a finished downloader.
 
 The immediate reference target used during bring-up is:
 
